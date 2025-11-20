@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset = "UTF-8">
+		<title>Динамічно сформована сторінка</title>
+        <link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<script> 
+			document.write('<div style="max-width: 700px; margin: 40px auto; font-family: Arial;">');
+            document.write('<h1 style="text-align:center; color:#333;">Динамічно сформована сторінка</h1>');
+            document.write('<h2 style="color:#1a4f8b; margin-top:20px;">Цей текст вставлено через document.write()</h2>');
+            document.write('<p style="font-size:17px;">Нижче наведено приклад структурованого контенту, сформованого динамічно:</p>');
+            document.write(`
+             <ul style="font-size:17px; line-height:1.6;">
+             <li>Динамічний HTML-контент</li>
+             <li>Елементи, згенеровані JavaScript</li>
+            <li>Акуратний вигляд сторінки 😎</li>
+            </ul> 
+           `);
+            document.write('<p style="text-align:center; margin-top:30px; color:green; font-weight:bold;">Кінець формування сторінки</p>');
+            document.write('</div>');
+		</script>
+        <br><br>
+        <a href="index.html" class="back-btn">← Повернутись на головну</a>
+	</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Робота з діалоговими вікнами</title>
+        <link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<script> 
+			"use strict";
+			alert("Привіт! Це моє перше діалогове вікно"); 
+			const answer=confirm("Давай познайомимось? Мене завати Марія, а тебе як?");
+			if (answer) {
+				const name=prompt ("Мене звати ...", ""); 
+				alert("Приємно познайомитись," + name + ".");
+			} 
+			else alert ("Добре, може наступного разу!");
+		</script>
+        <br><br>
+        <a href="index.html" class="back-btn">← Повернутись на головну</a>
+	</body>
+</html>

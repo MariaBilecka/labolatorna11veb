@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Лінійні алгоритми</title>
+        <link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<script> 
+			"use strict";
+			alert("Обчислюємо площу поверхні та периметр основи конуса.");
+
+            let r = parseFloat(prompt("Введіть радіус основи r:", ""));
+            let l = parseFloat(prompt("Введіть твірну конуса l:", ""));
+            let S = Math.PI * r * (r + l);
+            let P = 2 * Math.PI * r;
+
+alert("Площа поверхні конуса S = " + S.toFixed(2));
+alert("Периметр основи P = " + P.toFixed(2));
+		</script>
+        <br><br>
+        <a href="index.html" class="back-btn">← Повернутись на головну</a>
+	</body>
+</html>
